@@ -44,7 +44,7 @@ Pada tahap konfigurasi, berkas "env" disalin menjadi ".env" untuk menyesuaikan "
 
 
 
-Pada bagian pengelolaan repositori, pelacakan bug dan paket pengembangan dikelola melalui GitHub issues pada repositori utama, sedangkan dukungan teknis dan permintaan fitur diarahkan ke forum resmi. Dari sisi kebutuhan server, aplikasi mensyaratkan minimal **PHP 8.2+** dengan ekstensi "intl", "mbstring", "json", "mysqlnd" (untuk MySQL), dan "libcurl" (jika menggunakan "HTTP\CURLRequest"), sekaligus memperhatikan siklus dukungan versi PHP lama seperti PHP 8.1 (berakhir 31 Desember 2025) dan PHP 8.2 (berakhir 31 Desember 2026).
+Pada bagian pengelolaan repositori, pelacakan bug dan paket pengembangan dikelola melalui GitHub issues pada repositori utama, sedangkan dukungan teknis dan permintaan fitur diarahkan ke forum resmi. Dari sisi kebutuhan server, aplikasi mensyaratkan minimal **PHP 8.2+** dengan ekstensi "intl", "mbstring", "json', "mysqlnd" (untuk MySQL), dan "libcurl" (jika menggunakan "HTTP\CURLRequest"), sekaligus memperhatikan siklus dukungan versi PHP lama seperti PHP 8.1 (berakhir 31 Desember 2025) dan PHP 8.2 (berakhir 31 Desember 2026).
 
 
 
